@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.evidence.repo.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bundles": [
+  "e419s-memory-scaling-law-2026-11-27",
+  "e420m-division-of-labour-2026-11-27",
+  "e425-ledger-2026-11-27",
+  "e426-cbt-2026-11-27",
+  "e427-loss-2026-11-27",
+  "e427n-byzantine-index-2026-11-27"
+ ]
+}
